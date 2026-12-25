@@ -1,2 +1,2 @@
-# fullcenter-gym
-Sitio web para mi gimnasio
+# STOCk 2027
+Sitio web para mi mercaderia
